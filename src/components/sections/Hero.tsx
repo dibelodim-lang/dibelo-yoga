@@ -7,7 +7,7 @@ const Hero = () => {
   const reduced = useReducedMotion();
   return <>
     <section className="studio-inverse relative min-h-[620px] h-[86svh] max-h-[900px] flex items-center overflow-hidden">
-      <img src={heroPhoto.url} alt="Dimitris Dibelo in a revolved triangle pose in an abandoned industrial space" fetchPriority="high" className="absolute inset-0 w-full h-full object-cover object-center" />
+      <img src={heroPhoto.url} alt="Dimitris Dibelo in a revolved triangle pose in an abandoned industrial space" fetchPriority="high" className="absolute inset-0 w-full h-full object-cover object-[85%_center] sm:object-center" />
       <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/55 to-background/10" />
       <div className="container-wide relative w-full pt-20 pb-16">
         <motion.div initial={reduced ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="max-w-xl">
